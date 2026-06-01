@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Player - Examify</title>
+<link rel="stylesheet" href="./css/quiz.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="page-header">
+<div class="logo">Examify</div>
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="quizzes.html">Quizzes</a>
+<a href="leaderboard.html">Leaderboard</a>
+<a href="profile.html">Profile</a>
+</nav>
+</header>
+<main class="page-shell quiz-player-shell">
+<section class="quiz-topbar">
+<div>
+<span class="eyebrow" id="quizNameLabel">Quiz Session</span>
+<h1 id="questionTitle">Loading question...</h1>
+</div>
+<div class="quiz-stats">
+<div class="stat-pill">
+<span>Timer</span>
+<strong id="timerValue">00:45</strong>
+</div>
+<div class="stat-pill">
+<span>Score</span>
+<strong id="scoreValue">0</strong>
+</div>
+<div class="stat-pill">
+<span>Question</span>
+<strong id="progressValue">1 / 10</strong>
+</div>
+</div>
+</section>
+<section class="question-card">
+<div class="question-header">
+<p id="questionText">Welcome to your timed quiz. Press Next to begin.</p>
+</div>
+<div class="answer-grid" id="answerList"></div>
+</section>
+<section class="navigation-row">
+<button class="secondary-btn" id="prevBtn">Previous</button>
+<button class="secondary-btn" id="skipBtn">Skip</button>
+<button class="primary-btn" id="nextBtn">Next Question</button>
+</section>
+</main>
+<script src="./js/quiz.js"></script>
+</body>
+</html>

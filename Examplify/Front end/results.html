@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Results - Examify</title>
+<link rel="stylesheet" href="./css/quiz.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="page-header">
+<div class="logo">Examify</div>
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="quizzes.html">Quizzes</a>
+<a href="leaderboard.html">Leaderboard</a>
+<a href="profile.html">Profile</a>
+</nav>
+</header>
+<main class="page-shell results-shell">
+<section class="result-card">
+<div class="result-status">
+<h1>Quiz Complete</h1>
+<p id="resultMessage">Great effort! Review your score below.</p>
+</div>
+<div class="result-summary">
+<div>
+<span>Total Score</span>
+<strong id="finalScore">0</strong>
+</div>
+<div>
+<span>Correct</span>
+<strong id="correctCount">0</strong>
+</div>
+<div>
+<span>Questions</span>
+<strong id="questionCount">0</strong>
+</div>
+</div>
+<div class="achievement-panel">
+<h2>Achievements Unlocked</h2>
+<div class="badge-list" id="achievementList"></div>
+</div>
+<div class="result-actions">
+<a href="quiz-player.html" class="secondary-btn">Retry Quiz</a>
+<a href="leaderboard.html" class="primary-btn">View Leaderboard</a>
+</div>
+</section>
+</main>
+<script src="./js/quiz.js"></script>
+</body>
+</html>

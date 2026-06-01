@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard - Examify</title>
+
+<link rel="stylesheet"
+href="./css/dashboard.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="sidebar" id="sidebar">
+
+<div class="logo">
+Examify
+</div>
+
+<ul>
+
+<li class="active">
+<a href="dashboard.html">🏠 Dashboard</a>
+</li>
+
+<li>
+<a href="quizzes.html">📚 Quizzes</a>
+</li>
+
+<li>
+<a href="leaderboard.html">🏆 Leaderboard</a>
+</li>
+
+<li>
+<a href="profile.html">👤 Profile</a>
+</li>
+
+<li id="logoutBtn">
+🚪 Logout
+</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<header>
+
+<button id="menuBtn">
+☰
+</button>
+
+<div class="header-right">
+
+<button id="themeBtn">
+🌙
+</button>
+
+<img
+src="https://i.pravatar.cc/150"
+class="avatar">
+
+</div>
+
+</header>
+
+<section class="welcome">
+
+<h1>
+Welcome Back 👋
+</h1>
+
+<p>
+Track your learning journey
+and improve daily.
+</p>
+
+</section>
+
+<section class="stats">
+
+<div class="stat-card">
+
+<h3>Total Attempts</h3>
+
+<h2>54</h2>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Average Score</h3>
+
+<h2>87%</h2>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Best Score</h3>
+
+<h2>98%</h2>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Rank</h3>
+
+<h2>#12</h2>
+
+</div>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="card chart-card">
+
+<h2>
+Performance Analytics
+</h2>
+
+<canvas id="scoreChart"></canvas>
+
+</div>
+
+<div class="card profile-card">
+
+<img
+src="https://i.pravatar.cc/200"
+class="profile-img">
+
+<h3>
+Daniel Adeoluwa
+</h3>
+
+<p>
+Student
+</p>
+
+</div>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="card quick-card">
+
+<h2>Jump into Final Stage</h2>
+<p>Start a timed quiz, view your rank, or continue where you left off.</p>
+<div class="quick-actions">
+<a href="quiz-player.html?quiz=general" class="primary-btn">Start Quiz</a>
+<a href="results.html" class="secondary-btn">View Results</a>
+<a href="leaderboard.html" class="secondary-btn">Open Leaderboard</a>
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+Recent Activity
+</h2>
+
+<ul class="activity">
+
+<li>
+✅ Completed Mathematics CBT
+</li>
+
+<li>
+✅ Completed English Quiz
+</li>
+
+<li>
+🏆 Reached Top 20
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="card">
+
+<h2>
+Recent Activity
+</h2>
+
+<ul class="activity">
+
+<li>
+✅ Completed Mathematics CBT
+</li>
+
+<li>
+✅ Completed English Quiz
+</li>
+
+<li>
+🏆 Reached Top 20
+</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>
+Upcoming Quizzes
+</h2>
+
+<ul class="activity">
+
+<li>
+📚 Physics Mock Test
+</li>
+
+<li>
+📚 Chemistry Practice
+</li>
+
+<li>
+📚 Biology Assessment
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="./js/dashboard.js"></script>
+
+</body>
+
+</html>

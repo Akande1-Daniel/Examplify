@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="./css/admin.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="sidebar" id="sidebar">
+
+<div class="logo">
+Examify Admin
+</div>
+
+<ul>
+
+<li class="active">
+📊 Dashboard
+</li>
+
+<li>
+👥 Users
+</li>
+
+<li>
+📚 Subjects
+</li>
+
+<li>
+📝 Quizzes
+</li>
+
+<li>
+❓ Questions
+</li>
+
+<li id="logoutBtn">
+🚪 Logout
+</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<header>
+
+<button id="menuBtn">
+☰
+</button>
+
+<div class="header-actions">
+
+<input
+type="text"
+placeholder="Search..."
+class="search-box">
+
+<button id="themeBtn">
+🌙
+</button>
+
+</div>
+
+</header>
+
+<section class="stats">
+
+<div class="stat-card">
+<h3>Total Users</h3>
+<h2>2,450</h2>
+</div>
+
+<div class="stat-card">
+<h3>Total Quizzes</h3>
+<h2>120</h2>
+</div>
+
+<div class="stat-card">
+<h3>Total Attempts</h3>
+<h2>15,300</h2>
+</div>
+
+<div class="stat-card">
+<h3>Revenue</h3>
+<h2>$4,200</h2>
+</div>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="card">
+
+<h2>User Growth</h2>
+
+<canvas id="growthChart"></canvas>
+
+</div>
+
+<div class="card">
+
+<h2>Quick Actions</h2>
+
+<button class="action-btn">
+Add User
+</button>
+
+<button class="action-btn">
+Create Quiz
+</button>
+
+<button class="action-btn">
+Add Subject
+</button>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<div class="table-header">
+
+<h2>Recent Users</h2>
+
+<button class="add-btn">
++ Add User
+</button>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+<th>Email</th>
+<th>Role</th>
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Daniel</td>
+<td>daniel@example.com</td>
+<td>Student</td>
+
+<td>
+
+<button>Edit</button>
+
+<button class="danger">
+Delete
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>John</td>
+<td>john@example.com</td>
+<td>Admin</td>
+
+<td>
+
+<button>Edit</button>
+
+<button class="danger">
+Delete
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<div class="modal" id="userModal">
+
+<div class="modal-content">
+
+<h2>Add User</h2>
+
+<input
+type="text"
+placeholder="Full Name">
+
+<input
+type="email"
+placeholder="Email">
+
+<select>
+
+<option>
+Student
+</option>
+
+<option>
+Admin
+</option>
+
+</select>
+
+<button>
+Save User
+</button>
+
+</div>
+
+</div>
+
+<script src="./js/admin.js"></script>
+
+</body>
+</html>

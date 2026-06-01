@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile - Examify</title>
+<link rel="stylesheet" href="./css/quiz.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="page-header">
+<div class="logo">Examify</div>
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="quizzes.html">Quizzes</a>
+<a href="leaderboard.html">Leaderboard</a>
+<a href="profile.html" class="active">Profile</a>
+</nav>
+</header>
+<main class="page-shell profile-shell">
+<section class="profile-top">
+<div>
+<h1>Profile Settings</h1>
+<p>Keep your information up to date and view achievements from every quiz.</p>
+</div>
+<div class="badge-list">
+<span class="pill">Verified Student</span>
+<span class="pill">Performance Master</span>
+<span class="pill">Timekeeper</span>
+</div>
+</section>
+<section class="profile-grid">
+<div class="profile-card">
+<img src="https://i.pravatar.cc/220" alt="Profile avatar">
+<h2 id="profileName">Daniel Adeoluwa</h2>
+<p>Student • Final Stage</p>
+<div class="profile-stats">
+<div>
+<strong>87%</strong>
+<small>Average Score</small>
+</div>
+<div>
+<strong>54</strong>
+<small>Attempts</small>
+</div>
+<div>
+<strong>#12</strong>
+<small>Rank</small>
+</div>
+</div>
+</div>
+<div class="settings-card">
+<h2>Account Settings</h2>
+<form id="settingsForm">
+<label>Full Name</label>
+<input type="text" id="profileFullName" value="Daniel Adeoluwa">
+<label>Email Address</label>
+<input type="email" id="profileEmail" value="daniel@example.com">
+<label>Notification</label>
+<select id="notificationSetting">
+<option value="on">Email Alerts On</option>
+<option value="off">Email Alerts Off</option>
+</select>
+<button type="submit" class="primary-btn">Save Settings</button>
+</form>
+</div>
+</section>
+<section class="achievement-panel">
+<h2>Achievement Badges</h2>
+<div class="badge-grid">
+<div class="badge-card">
+<h3>Speed Master</h3>
+<p>Finish 5 quizzes under time limit.</p>
+</div>
+<div class="badge-card">
+<h3>Accuracy Ace</h3>
+<p>Score over 90% on a quiz.</p>
+</div>
+<div class="badge-card">
+<h3>Consistency Champ</h3>
+<p>Complete 7 quizzes in a row.</p>
+</div>
+</div>
+</section>
+</main>
+<script src="./js/quiz.js"></script>
+</body>
+</html>
